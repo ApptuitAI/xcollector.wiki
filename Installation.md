@@ -7,7 +7,7 @@
  1. Download and install latest version
     * Option A: Install using web URL
       * Get the download link to latest release from the [Releases Page](https://github.com/ApptuitAI/xcollector/releases)  
-        *** ADD SCREENSHOT HERE ***
+        ![](screenshots/DownloadRelease.png)
       * Install using the link:  
         `yum install https://github.com/ApptuitAI/xcollector/releases/download/apptuit-v0.6.0/xcollector-0.6-1.x86_64.rpm`  
     * Option B: Install from local file
@@ -22,7 +22,7 @@
     * `vi /etc/xcollector/xcollector.yml`
     * Un-comment the tags section and enable the tags relevant to your environment
  1. If you are running nginx, verify log file format: [NGiNXAccessLog](NGiNXAccessLog)
- 1. If you are running tomcat, verify log file format: [TomcatAccessLog](TomcatAccessLog)
+ 1. If you are running tomcat, change your log configuration as described in: [TomcatAccessLog](TomcatAccessLog)
  1. Start the collector:  
     `service xcollector start`
  1. In case of trouble with xcollector on startup look at:  
@@ -31,4 +31,4 @@
 
 ### For APT based distros
 
-TBD
+TODO
