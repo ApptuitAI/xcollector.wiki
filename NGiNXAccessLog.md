@@ -4,7 +4,7 @@ XCollector looks for NGINX access logs by default at the following location: `/v
 
 Check if your current log format is supported out of the box. Nginx configuration file `/etc/nginx/nginx.conf` should have one of:  
  1. an entry `access_log logs/access.log combined;` (combined is a predefined log format in nginx)
- 1. OR you are using the default values for `http.log_format` and `http.access_log` options, which look like this:
+ 1. OR you are using the default values for `http:log_format` and `http:access_log` options, which look like this:
  ```
      http {
        log_format  main  '$remote_addr - $remote_user [$time_local] "$request" '
@@ -15,9 +15,9 @@ Check if your current log format is supported out of the box. Nginx configuratio
 ```
 
 ##### If your access log is supported out of the box:
-No more changes are necessary to the configuration. However, it is ***highly recommended*** that you enable APPTUIT EXTENDED LOG FORMAT on NGINX, to get richer metrics on response times, upstream latency etc.
+No more changes are necessary to the configuration. However, the default configuration does not have enough data to extract metrics like response times, upstream latency etc. To get richer metrics, it is ***highly recommended*** that you log additional fields like `$request_length $bytes_sent $request_time $upstream_response_time` in the access log.
 
-To enable the apptuit extended format, change `http.log_format` and `http.access_log` options in `/etc/nginx/nginx.conf` to:
+To add these fields to the log file, update `http:log_format` and `http:access_log` options in `/etc/nginx/nginx.conf` to:
 ```
 http {
 #    log_format  main  '$remote_addr - $remote_user [$time_local] "$request" '
@@ -35,7 +35,7 @@ http {
 ```
 
 ###### If your current access log format is NOT supported out of the box:
- (and not APPTUIT EXTENDED LOG FORMAT), then we recommend:
-   1. Verify that the following fields are enabled in the log: ``
-   1. Create patterns as described in [CustomGrokPatterns](CustomGrokPatterns)
-   1. Edit the `/etc/xcollector/grok_nginx.yml` file and update `grok: additional_patterns:` section with the correct patterns
+ 1. Verify that the following fields are enabled in the log:  
+   `$request $status $request_length $bytes_sent $request_time $upstream_response_time`
+ 1. Create a pattern that matches your log file format as described in [CustomGrokPatterns](CustomGrokPatterns)
+ 1. Update the correct patterns in `/etc/xcollector/grok_nginx.yml` file under the section `grok: additional_patterns:`.
