@@ -1,4 +1,3 @@
-#### NGINX Access Log format 
 NGINX Access log related configuration is in the file: `vi /etc/xcollector/grok_nginx.yml`
 
 XCollector looks for NGINX access logs by default at the following location: `/var/log/nginx/access.log`. If your access logs are in a different location, update the `input.path` option to the right location

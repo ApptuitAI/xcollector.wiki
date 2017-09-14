@@ -1,5 +1,3 @@
-# Installation
-
 ### Pre-requisites
  * An [apptuit.ai](https://apptuit.ai) account
  * Access token for your account
