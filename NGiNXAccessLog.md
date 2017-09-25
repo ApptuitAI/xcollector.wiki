@@ -2,6 +2,9 @@ NGINX Access log related configuration is in the file: `vi /etc/xcollector/grok_
 
 XCollector looks for NGINX access logs by default at the following location: `/var/log/nginx/access.log`. If your access logs are in a different location, update the `input.path` option to the right location
 
+Xcollector runs as user `xcollector`. Make sure the xcollector user has read 
+permission on the access log file.
+
 Check if your current log format is supported out of the box. Nginx configuration file `/etc/nginx/nginx.conf` should have one of:  
  1. an entry `access_log logs/access.log combined;` (combined is a predefined log format in nginx)
  1. OR you are using the default values for `http:log_format` and `http:access_log` options, which look like this:

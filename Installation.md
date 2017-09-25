@@ -5,7 +5,7 @@
 ### For RPM based distros
 
  1. Download and install latest version
-    * Get the download link to latest release from the [Releases Page](https://github.com/ApptuitAI/xcollector/releases)  
+    * Get the download link to latest .rpm package from the [Releases Page](https://github.com/ApptuitAI/xcollector/releases)  
       ![](screenshots/DownloadRelease.png)
     * Download the package using the copied link  
       `wget https://github.com/ApptuitAI/xcollector/releases/download/apptuit-v0.6.0/xcollector-0.6-1.x86_64.rpm`
@@ -28,7 +28,7 @@
 ### For DEB based distros
 
 1. Download and install latest version
-   * Get the download link to latest release from the [Releases Page](https://github.com/ApptuitAI/xcollector/releases)  
+   * Get the download link to latest .deb package from the [Releases Page](https://github.com/ApptuitAI/xcollector/releases)  
      ![](screenshots/DownloadRelease.png)
    * Download the package using the copied link  
      `wget https://github.com/ApptuitAI/xcollector/releases/download/apptuit-v0
