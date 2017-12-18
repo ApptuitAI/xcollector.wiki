@@ -8,9 +8,9 @@
     * Get the download link to latest .rpm package from the [Releases Page](https://github.com/ApptuitAI/xcollector/releases)  
       ![](screenshots/DownloadRelease.png)
     * Download the package using the copied link  
-      `wget https://github.com/ApptuitAI/xcollector/releases/download/apptuit-v0.6.0/xcollector-0.6-1.x86_64.rpm`
+      `wget https://github.com/ApptuitAI/xcollector/releases/download/apptuit-v0.8.0/xcollector-0.8.0-1.x86_64.rpm`
     * Install the collector  
-      `yum --nogpgcheck localinstall xcollector-0.6-1.x86_64.rpm`
+      `yum --nogpgcheck localinstall xcollector-0.8.0-1.x86_64.rpm`
  1. Update token in the config
     * `vi /etc/xcollector/xcollector.yml`
     * Change `access_token: "PASTE_ACCESS_TOKEN_HERE"` to `access_token: "<TOKEN>"`
@@ -31,10 +31,12 @@
    * Get the download link to latest .deb package from the [Releases Page](https://github.com/ApptuitAI/xcollector/releases)  
      ![](screenshots/DownloadRelease.png)
    * Download the package using the copied link  
-     `wget https://github.com/ApptuitAI/xcollector/releases/download/apptuit-v0
-   .6.0/xcollector_0.6-1_amd64.deb`
+     `wget https://github.com/ApptuitAI/xcollector/releases/download/apptuit-v0.8.0/xcollector_0.8.0-1_amd64.deb`
    * Install the collector  
-     `sudo apt install ./xcollector_0.6-1_amd64.deb`
+     `sudo apt install ./xcollector_0.8.0-1_amd64.deb`  
+     In older versions of Ubuntu, where `apt` does not support local install, use the following sequence of commands instead  
+     `sudo dpkg -i ./xcollector_0.8.0-1_amd64.deb`  
+     `sudo apt install -f`  
 1. Update token in the config
    * `vi /etc/xcollector/xcollector.yml`
    * Change `access_token: "PASTE_ACCESS_TOKEN_HERE"` to `access_token: "<TOKEN>"`
