@@ -33,8 +33,10 @@
    * Download the package using the copied link  
      `wget https://github.com/ApptuitAI/xcollector/releases/download/apptuit-v0.8.0/xcollector_0.8.0-1_amd64.deb`
    * Install the collector  
+     `sudo apt update`  
      `sudo apt install ./xcollector_0.8.0-1_amd64.deb`  
      In older versions of Ubuntu, where `apt` does not support local install, use the following sequence of commands instead  
+     `sudo apt update`  
      `sudo dpkg -i ./xcollector_0.8.0-1_amd64.deb`  
      `sudo apt install -f`  
 1. Update token in the config
