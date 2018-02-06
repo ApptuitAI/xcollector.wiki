@@ -31,7 +31,7 @@ Note: In case of issues, the installation log is available in the current workin
 
 ### Installing using a rpm file
 
-*This is no longer the recommended method.* Please use the [installation script](#installing-from-the-repo) instead
+**This is no longer the recommended method.** Please use the [installation script](#installing-from-the-repo) instead
 
  1. Download and install latest version
     * Get the download link to latest .rpm package from the [Releases Page](https://github.com/ApptuitAI/xcollector/releases)  
@@ -56,7 +56,7 @@ Note: In case of issues, the installation log is available in the current workin
 
 ### Installing using a deb file
 
-*This is no longer the recommended method.* Please use the [installation script](#installing-from-the-repo) instead
+**This is no longer the recommended method.** Please use the [installation script](#installing-from-the-repo) instead
 
 1. Download and install latest version
    * Get the download link to latest .deb package from the [Releases Page](https://github.com/ApptuitAI/xcollector/releases)  
