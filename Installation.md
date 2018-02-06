@@ -2,7 +2,36 @@
  * An [apptuit.ai](https://apptuit.ai) account
  * Access token for your account
 
-### For RPM based distros
+### Installing from the repo
+
+XCollector is available via debian & yum repositories on bintray. For convenience, an installation script is available that can setup the repo, install the package and update the access-token in the configuration file.
+
+The installation script is also open-source and available at [https://git.io/get-xcollector](https://git.io/get-xcollector)
+
+To install using the installation script and `wget`, run:
+```bash
+XC_ACCESS_TOKEN=your_access_token bash -c "$(wget -qO- https://git.io/get-xcollector)"
+```
+
+Alternately, to install using the installation script and `curl`, run:
+```bash
+XC_ACCESS_TOKEN=your_access_token bash -c "$(curl -Ls  https://git.io/get-xcollector)"
+```
+
+Note: In case of issues, the installation log is available in the current working directory with the name `xcollector-install.log`
+
+1. If you are running NGINX, verify log file format: [NGiNXAccessLog](NGiNXAccessLog)
+1. If you are running Tomcat, change your log configuration as described in: [TomcatAccessLog](TomcatAccessLog)
+1. restart the collector:  
+   `sudo service xcollector restart`
+1. In case of trouble with XCollector on startup look at:  
+   `service xcollector status`  
+   `/var/log/xcollector/xcollector.log`  
+
+
+### Installing using a rpm file
+
+*This is no longer the recommended method.* Please use the [installation script](#installing-from-the-repo) instead
 
  1. Download and install latest version
     * Get the download link to latest .rpm package from the [Releases Page](https://github.com/ApptuitAI/xcollector/releases)  
@@ -25,7 +54,9 @@
     `service xcollector status`  
     `/var/log/boot.log `  
 
-### For DEB based distros
+### Installing using a deb file
+
+*This is no longer the recommended method.* Please use the [installation script](#installing-from-the-repo) instead
 
 1. Download and install latest version
    * Get the download link to latest .deb package from the [Releases Page](https://github.com/ApptuitAI/xcollector/releases)  
