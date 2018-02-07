@@ -8,12 +8,12 @@ XCollector is available via debian & yum repositories on bintray. For convenienc
 
 The installation script is also open-source and available at [https://git.io/get-xcollector](https://git.io/get-xcollector). We deeply appreciate contributions from our community! Feel free to send us pull requests and/or file issues.
 
-To install using the installation script and `wget`, run (replace `PASTE_ACCESS_TOKEN_HERE` with your Apptuit API access token):
+To install using the installation script and `wget`, run (**replace PASTE_ACCESS_TOKEN_HERE with your Apptuit API access token**):
 ```bash
 XC_ACCESS_TOKEN=PASTE_ACCESS_TOKEN_HERE bash -c "$(wget -qO- https://git.io/get-xcollector)"
 ```
 
-Alternately, to install using the installation script and `curl`, run (replace `PASTE_ACCESS_TOKEN_HERE` with your Apptuit API access token):
+Alternately, to install using the installation script and `curl`, run (**replace PASTE_ACCESS_TOKEN_HERE with your Apptuit API access token**):
 ```bash
 XC_ACCESS_TOKEN=PASTE_ACCESS_TOKEN_HERE bash -c "$(curl -Ls  https://git.io/get-xcollector)"
 ```
