@@ -4,32 +4,39 @@
 
 ### Installing from the repo
 
-XCollector is available via debian & yum repositories on bintray. For convenience, an installation script is available that can setup the repo, install the package and update the access-token in the configuration file.
+XCollector is available via debian & yum repositories on bintray. For convenience, an **__installation script__** is available that can setup the repo, install the package and update configuration in /etc/xcollector/xcollector.yml.
 
-The installation script is also open-source and available at [https://git.io/get-xcollector](https://git.io/get-xcollector)
+The installation script is also open-source and available at [https://git.io/get-xcollector](https://git.io/get-xcollector). We deeply appreciate contributions from our community! Feel free to send us pull requests and/or file issues.
 
-To install using the installation script and `wget`, run:
+To install using the installation script and `wget`, run (replace `PASTE_ACCESS_TOKEN_HERE` with your Apptuit API access token):
 ```bash
-XC_ACCESS_TOKEN=your_access_token bash -c "$(wget -qO- https://git.io/get-xcollector)"
+XC_ACCESS_TOKEN=PASTE_ACCESS_TOKEN_HERE bash -c "$(wget -qO- https://git.io/get-xcollector)"
 ```
 
-Alternately, to install using the installation script and `curl`, run:
+Alternately, to install using the installation script and `curl`, run (replace `PASTE_ACCESS_TOKEN_HERE` with your Apptuit API access token):
 ```bash
-XC_ACCESS_TOKEN=your_access_token bash -c "$(curl -Ls  https://git.io/get-xcollector)"
+XC_ACCESS_TOKEN=PASTE_ACCESS_TOKEN_HERE bash -c "$(curl -Ls  https://git.io/get-xcollector)"
 ```
 
-Note: In case of issues, the installation log is available in the current working directory with the name `xcollector-install.log`
+**Note:** In case of issues, the installation log is available in the current working directory with the name `xcollector-install.log`
 
+##### Supported environment variables
+ * **XC_ACCESS_TOKEN**: Sets the access_token configuration option
+ * **XC_GLOBAL_TAGS**: Sets the tags configuration option. Format for this variable is `XC_GLOBAL_TAGS=env:prod,data_center=SFO,micro_service=accounts` (ie use colon to separate key from value and use comma to separate key-value pairs.
+ * **XC_INSTALL_ONLY**: Set the variable to true (or any non null value) if the installation script should install and configure the package, but **not** start it
+
+##### Post install configuration
 1. If you are running NGINX, verify log file format: [NGiNXAccessLog](NGiNXAccessLog)
 1. If you are running Tomcat, change your log configuration as described in: [TomcatAccessLog](TomcatAccessLog)
-1. restart the collector:  
-   `sudo service xcollector restart`
-1. In case of trouble with XCollector on startup look at:  
+1. restart the collector:  `service xcollector restart`
+
+##### Debugging issues
+In case of trouble with XCollector on startup look at:  
    `service xcollector status`  
    `/var/log/xcollector/xcollector.log`  
 
 
-### Installing using a rpm file
+### (Deprecated) Installing using a rpm file
 
 **This is no longer the recommended method.** Please use the [installation script](#installing-from-the-repo) instead
 
@@ -54,7 +61,7 @@ Note: In case of issues, the installation log is available in the current workin
     `service xcollector status`  
     `/var/log/boot.log `  
 
-### Installing using a deb file
+### (Deprecated) Installing using a deb file
 
 **This is no longer the recommended method.** Please use the [installation script](#installing-from-the-repo) instead
 
